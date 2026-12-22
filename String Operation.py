@@ -1,0 +1,40 @@
+# Membership operation
+# in :- Check any word or characters is present in the string.
+# Then it will return output as boolean (True- is present/False- is not present)
+
+s1 = "Python is easy and fast learning program"
+print(s1)
+print("Python" in s1)
+print("p" in s1)
+print("k" in s1)
+print("z" in s1)
+print()
+
+# not in :- Check that word or charecter should not be present in the string. Its opposite of "in" operation
+# Then it will return output as boolean (True- is not present/False- is present)
+
+s2 = "Python is easy to understand"
+print("java" not in s2)
+print("l" not in s2)
+print("understand" not in s2)
+print("i" not in s2)
+print()
+
+# stip() Function
+# The strip() method is used to removes any whitespace from the beginning or the end
+
+print("python" == "python")
+print("python " == "python")
+
+s3 = "      Python   "
+print(s3.strip() == "Python")
+print()
+
+# replace() Function
+# The replace() method replaces a string with another string
+
+s4 = "This is java program practise session."
+print(s4)
+print(s4.replace("java", "python"))
+print(s4.replace("a","A"))   #It will replace all character
+print(s4.replace("a","A",3))   # Giving count it will replace only 3 character
