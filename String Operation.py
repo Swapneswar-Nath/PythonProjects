@@ -2,6 +2,7 @@
 # in :- Check any word or characters is present in the string.
 # Then it will return output as boolean (True- is present/False- is not present)
 
+
 s1 = "Python is easy and fast learning program"
 print(s1)
 print("Python" in s1)
@@ -38,3 +39,16 @@ print(s4)
 print(s4.replace("java", "python"))
 print(s4.replace("a","A"))   #It will replace all character
 print(s4.replace("a","A",3))   # Giving count it will replace only 3 character
+
+
+#Counting Substring from a string
+#Count()
+#Syntax:- string.count(substring)
+
+s5= "We are learning python. python is fun."
+s6= "python"
+print(s5.count(s6))
+print(f"Occurrences of \"{s6}\" in \"{s5}\" is {s5.count(s6)}")
+s7= "learn"
+print(s5.count(s7))
+print(f"Occurrences of \"{s7}\" in \"{s5}\" is {s5.count(s7)}")
