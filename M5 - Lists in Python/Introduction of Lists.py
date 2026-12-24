@@ -15,3 +15,7 @@ print(day_in_week[0])
 print(day_in_week[3])
 print(f"The last day of week is {day_in_week[6]}")
 print(day_in_week[-3])  #Negative indexing
+print(day_in_week[8])
+
+
+

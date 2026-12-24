@@ -40,7 +40,6 @@ print(s4.replace("java", "python"))
 print(s4.replace("a","A"))   #It will replace all character
 print(s4.replace("a","A",3))   # Giving count it will replace only 3 character
 
-
 #Counting Substring from a string
 #Count()
 #Syntax:- string.count(substring)
