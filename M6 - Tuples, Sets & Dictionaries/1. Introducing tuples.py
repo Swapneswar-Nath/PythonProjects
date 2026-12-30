@@ -12,6 +12,7 @@ t1 = (10, 1.5, True, "JAVA", [1,5,5.5], (4,"Python", 7.9))
 print(type(t1))
 print(t1)
 print(len(t1))
+print(len(t1))
 
 # Accessing items of a tuple - index
 print(t1[3])
